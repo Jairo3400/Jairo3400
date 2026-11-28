@@ -6,15 +6,16 @@
 
 📍 Quito, Ecuador
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu.correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jairo-ubilluz)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jairoubilluz5@gmail.com)
 
 ---
 
-### 🌐 Proyecto Web en Vivo
-**Plataforma Comunitaria "Nuevo Mundo"** — Desplegada en GitHub Pages
+### 🌐 Proyecto web en vivo
+**Plataforma comunitaria "Nuevo Mundo"**, desplegada en GitHub Pages
 
-[![Ver Nuevo Mundo](https://img.shields.io/badge/Visitar_Nuevo_Mundo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://jairo3400.github.io/TU-REPO-NUEVO-MUNDO/)
+[![Visitar Nuevo Mundo](https://img.shields.io/badge/Visitar_Nuevo_Mundo-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://jairo3400.github.io/Nuevo_Mundo/)
+[![Ver código](https://img.shields.io/badge/Ver_código-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jairo3400/Nuevo_Mundo)
 
 </div>
 
@@ -22,10 +23,19 @@
 
 ### 👨‍💻 Sobre mí
 
-- ⚙️ Enfocado en el desarrollo **Backend**, **Ingeniería/Analítica de Datos** y **Automatización de flujos**.
+- ⚙️ Enfocado en el desarrollo **Backend**, **Ingeniería y Analítica de Datos** y **Automatización de flujos**.
 - 🏗️ Me gusta construir soluciones con arquitecturas limpias, código testeable y entornos reproducibles con Docker.
 - 🏆 Participante activo en hackatones de tecnología, datos e inteligencia artificial.
 - 🌱 Constantemente mejorando en buenas prácticas de ingeniería de software, APIs REST y despliegue en la nube.
+
+---
+
+### 🏆 Logros y formación
+
+- Ganador del Hackatón MediaHack 2025 (UNESCO y Openlab) con Goddard, una plataforma de datos abiertos.
+- Backend de ChuyAI (Hackatón Expo Clean 2026): API con FastAPI y más de 280 pruebas automatizadas con Pytest.
+- Más de 8 tableros en Power BI y procesos ETL con Python, R y SQL en CONAFIPS.
+- Certificaciones: AWS Academy (Cloud Foundations, Data Engineering, Machine Learning Foundations y Machine Learning for NLP), Cisco Networking Academy (Introducción a la Ciberseguridad) y Blue Team Fundamentals (CyberWarFare Labs).
 
 ---
 
@@ -63,12 +73,3 @@
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS_Cloud_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-
----
-
-### 📊 Actividad en GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Jairo3400&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jairo3400&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" alt="Top Languages" />
-</div>
